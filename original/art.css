@@ -1,0 +1,23 @@
+.art1 {
+	font-family: "新細明體";
+	font-size: 14px;
+	line-height: 16px;
+}
+.art2 {
+	font-family: "新細明體";
+	font-size: 11px;
+}
+.table1 {
+	border: 1px dashed #999999;
+}
+.table2 {
+	border: 2px dashed #FFFFFF;
+}
+.standard-1 {
+	font-family: "標楷體";
+	font-size: 20px;
+	color: #FFFFFF;
+}
+.table3 {
+	border: 2px groove #FFFFFF;
+}
